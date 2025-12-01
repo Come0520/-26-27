@@ -1,8 +1,9 @@
-import { ChartBar, Map, Target, Shield, BookOpen, Flag } from 'lucide-react';
+import { ChartBar, Map, Target, Shield, BookOpen, Flag, Network } from 'lucide-react';
 
 export const SECTIONS = [
   { id: 'diagnosis', title: '战略诊断', icon: ChartBar },
   { id: 'strategy', title: '指导方针', icon: Target },
+  { id: 'org-chart', title: '组织架构', icon: Network },
   { id: 'action', title: '实施路径', icon: Map },
   { id: 'implementation', title: '保障与风险', icon: Shield },
   { id: 'milestones', title: '里程碑与KPI', icon: Flag },
